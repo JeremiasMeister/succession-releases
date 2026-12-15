@@ -1,12 +1,12 @@
 {
-  "version": "0.24.0",
-  "releaseDate": "2026-12-01",
-  "downloadPage": "https://github.com/JeremiasMeister/succession-releases/releases/tag/v0.24.0",
-  "releaseNotes": "Release v0.24.0\n\nNew Features:\n- Coffee plan replaces Individual, Studio and Business\n- Every paid plan is shown as Coffee in the app and the CLI\n- License tokens accept every paid plan\n\nBug Fixes:\n- Restore Photoshop bridge authentication in UXP (PS-281)\n- Remove the Change Plan button, which no longer had a plan to change to\n- CLI shows the plan as Coffee and names what the license server sent\n\nImprovements:\n- Licensing guide describes Free, Coffee and Enterprise; Free allows commercial use\n- Guides for upgrading, account deletion and billing match the app\n- Messages, tooltips and guides reworded in plain sentences\n- Dependency updates, including ed25519-dalek 3 for the curve25519-dalek advisory (PS-287)",
+  "version": "0.25.0",
+  "releaseDate": "2026-12-15",
+  "downloadPage": "https://github.com/JeremiasMeister/succession-releases/releases/tag/v0.25.0",
+  "releaseNotes": "Release v0.25.0\n\nNew Features\n- Use Test flow to try unsaved graphs with sample data, replay a previous run and check expected outputs without deploying (PS-295)\n- Inspect solutions, preview graph edits and test workflows through MCP. Turn on Follow AI to watch edits on the canvas (PS-295, PS-275)\n\nBug Fixes\n- Protect unsaved edits across tabs and keep solution references intact when graphs are renamed (PS-295)\n- Deploy the selected graph and make flow tests follow the same data and routing rules as live runs (PS-295)\n\nImprovements\n- Follow the new Test flow and MCP guides to check results and continue paused tests (PS-295, PS-275)\n- Limit open folders when listing or compressing deeply nested directories (PS-293)",
   "assets": {
-    "windows": "https://github.com/JeremiasMeister/succession-releases/releases/download/v0.24.0/Project.Succession_0.24.0_x64_en-US.msi",
-    "linux": "https://github.com/JeremiasMeister/succession-releases/releases/download/v0.24.0/Project.Succession_0.24.0_amd64.deb",
-    "macos_arm": "https://github.com/JeremiasMeister/succession-releases/releases/download/v0.24.0/Project.Succession_0.24.0_aarch64.dmg",
-    "macos_intel": "https://github.com/JeremiasMeister/succession-releases/releases/download/v0.24.0/Project.Succession_0.24.0_x64.dmg", "docker_runner": {"url": "https://github.com/JeremiasMeister/succession-releases/releases/download/v0.24.0/succession-runner.tar.gz", "arch": "amd64"}
+    "windows": "https://github.com/JeremiasMeister/succession-releases/releases/download/v0.25.0/Project.Succession_0.25.0_x64_en-US.msi",
+    "linux": "https://github.com/JeremiasMeister/succession-releases/releases/download/v0.25.0/Project.Succession_0.25.0_amd64.deb",
+    "macos_arm": "https://github.com/JeremiasMeister/succession-releases/releases/download/v0.25.0/Project.Succession_0.25.0_aarch64.dmg",
+    "macos_intel": "https://github.com/JeremiasMeister/succession-releases/releases/download/v0.25.0/Project.Succession_0.25.0_x64.dmg", "docker_runner": {"url": "https://github.com/JeremiasMeister/succession-releases/releases/download/v0.25.0/succession-runner.tar.gz", "arch": "amd64"}
   }
 }
