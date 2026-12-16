@@ -1,12 +1,11 @@
 {
-  "version": "0.25.0",
-  "releaseDate": "2026-12-15",
-  "downloadPage": "https://github.com/JeremiasMeister/succession-releases/releases/tag/v0.25.0",
-  "releaseNotes": "Release v0.25.0\n\nNew Features\n- Use Test flow to try unsaved graphs with sample data, replay a previous run and check expected outputs without deploying (PS-295)\n- Inspect solutions, preview graph edits and test workflows through MCP. Turn on Follow AI to watch edits on the canvas (PS-295, PS-275)\n\nBug Fixes\n- Protect unsaved edits across tabs and keep solution references intact when graphs are renamed (PS-295)\n- Deploy the selected graph and make flow tests follow the same data and routing rules as live runs (PS-295)\n\nImprovements\n- Follow the new Test flow and MCP guides to check results and continue paused tests (PS-295, PS-275)\n- Limit open folders when listing or compressing deeply nested directories (PS-293)",
+  "version": "0.25.1",
+  "releaseDate": "2026-12-16",
+  "downloadPage": "https://github.com/JeremiasMeister/succession-releases/releases/tag/v0.25.1",
+  "releaseNotes": "Release v0.25.1\n\nBug Fixes\n- Fixed clicks in the More actions menu on macOS. Selecting only connections now shows just Delete Selected.\n- Fixed misleading snippet save confirmations. If a save fails, your name and description stay in the dialog so you can retry.\n- Mesh Optimize now rejects invalid Simplify settings before processing the file (PS-266).\n- Nodes interrupted by a stop or timeout no longer flash green as if they succeeded (PS-274).\n- The update manifest now lists an Intel Mac download only when the installer is available.",
   "assets": {
-    "windows": "https://github.com/JeremiasMeister/succession-releases/releases/download/v0.25.0/Project.Succession_0.25.0_x64_en-US.msi",
-    "linux": "https://github.com/JeremiasMeister/succession-releases/releases/download/v0.25.0/Project.Succession_0.25.0_amd64.deb",
-    "macos_arm": "https://github.com/JeremiasMeister/succession-releases/releases/download/v0.25.0/Project.Succession_0.25.0_aarch64.dmg",
-    "macos_intel": "https://github.com/JeremiasMeister/succession-releases/releases/download/v0.25.0/Project.Succession_0.25.0_x64.dmg", "docker_runner": {"url": "https://github.com/JeremiasMeister/succession-releases/releases/download/v0.25.0/succession-runner.tar.gz", "arch": "amd64"}
+    "windows": "https://github.com/JeremiasMeister/succession-releases/releases/download/v0.25.1/Project.Succession_0.25.1_x64_en-US.msi",
+    "linux": "https://github.com/JeremiasMeister/succession-releases/releases/download/v0.25.1/Project.Succession_0.25.1_amd64.deb",
+    "macos_arm": "https://github.com/JeremiasMeister/succession-releases/releases/download/v0.25.1/Project.Succession_0.25.1_aarch64.dmg", "docker_runner": {"url": "https://github.com/JeremiasMeister/succession-releases/releases/download/v0.25.1/succession-runner.tar.gz", "arch": "amd64"}
   }
 }
